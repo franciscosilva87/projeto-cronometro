@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Orbitron", sans-serif;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #22025ecb;
+    gap: 2rem;
+    height: 100vh;
+}
+
+.container h1 {
+    color: #175cff;
+    font-weight: bold;
+}
+
+.box {
+    width: 350px;
+    height: 300px;
+    border: solid 1px #172953;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #eee9e9;
+    margin-top: 15px;
+    border-radius: 25px;
+    box-shadow: 0 0 10px 5px rgba(1, 20, 161, 0.785);
+}
+
+.timer {
+    display: flex;
+    font-size: 40px;
+    font-weight: bold;
+    color: #333;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.time {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10px;
+    color: #172953;
+    min-width: 90px;
+}
+
+.separator {
+    padding: 0 10px;
+    color: #525763;
+
+}
+
+#miliseconds {
+    color: #525763;
+    font-size: 20px;
+}
+
+.buttons {
+    display: flex;
+    gap: 1rem;
+}
+
+.btn {
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 30px;
+    padding: 10px 20px;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+}
+
+#startBtn {
+    background-color: #175cff;
+    color: #fff;
+}
+
+#stopBtn,
+#resumeBtn {
+    display: none;
+}
