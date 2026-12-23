@@ -10,8 +10,13 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-origi
 />
 <img 
 width="40px"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css/css-original.svg" />
-
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css/css-original.svg" 
+/>
+<img
+width="40px"
+src="https://github.com/voodootikigod/logo.js/blob/1544bdeed6d618a6cfe4f0650d04ab8d9cfa76d9/js.svg" 
+/>
+ 
 <img 
-width="700"
-src="[https://github.com/franciscosilva87/projeto-responsivo/blob/main/img/Site-Mobile-Desktop.png?raw=true](https://github.com/franciscosilva87/projeto-cronometro/blob/main/cronometro.png)" />
+width="400"
+src="https://github.com/franciscosilva87/projeto-cronometro/blob/main/cronometro.png?raw=true" />
